@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Obsidian Cinema player control bar: dark glass with an amber hairline -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#E60B0D12" />
+    <stroke android:width="0.5dp" android:color="#33F4B740" />
+</shape>

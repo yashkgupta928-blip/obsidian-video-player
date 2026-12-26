@@ -21,7 +21,7 @@
         <shape android:shape="rectangle" >
             <corners android:radius="8dip" />
 
-            <solid android:color="#40ffffff" />
+            <solid android:color="#3AF5F6F8" />
         </shape>
     </item>
     <item android:id="@android:id/secondaryProgress">

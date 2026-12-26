@@ -21,9 +21,9 @@
         <shape android:shape="rectangle" >
 
             <stroke
-                android:color="#30000000" />
+                android:color="#40151923" />
 
-            <solid android:color="#30000000" />
+            <solid android:color="#40151923" />
         </shape>
     </item>
     <item android:id="@android:id/progress">
@@ -32,7 +32,7 @@
             android:scaleWidth="100%" >
             <shape android:shape="rectangle" >
                 <stroke
-                    android:color="#30000000" />
+                    android:color="#40151923" />
 
 
                 <solid android:color="@color/ui_accent_secondary" />

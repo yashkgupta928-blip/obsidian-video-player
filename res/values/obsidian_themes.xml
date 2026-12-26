@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Obsidian Cinema theme overrides for styles originally defined in MediaLib.
+  App-module styles replace library styles of the same name.
+-->
+<resources>
+
+    <style name="ArchosTheme" parent="Theme.AppCompat">
+        <item name="actionBarStyle">@style/Widget.Material.ActionBar.Archos</item>
+        <item name="colorPrimary">@color/obsidian_surface</item>
+        <item name="colorPrimaryDark">@color/obsidian_base</item>
+        <item name="colorAccent">@color/obsidian_accent</item>
+        <item name="android:navigationBarColor">@color/obsidian_base</item>
+        <item name="android:statusBarColor">@color/obsidian_base</item>
+        <item name="alertDialogTheme">@style/Theme.AlertDialog</item>
+    </style>
+
+    <style name="ArchosThemeBlueNoActionBar" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@drawable/obsidian_window_bg</item>
+        <item name="windowActionModeOverlay">true</item>
+        <item name="actionBarStyle">@style/Widget.Holo.ActionBar.Archos</item>
+        <item name="colorPrimary">@color/obsidian_surface</item>
+        <item name="colorPrimaryDark">@color/obsidian_base</item>
+        <item name="colorAccent">@color/obsidian_accent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="drawerArrowStyle">@style/DrawerArrowStyle</item>
+        <item name="actionOverflowButtonStyle">@style/OverflowButtonStyle</item>
+        <item name="colorControlNormal">@color/obsidian_text_primary</item>
+        <item name="android:navigationBarColor">@color/obsidian_base</item>
+    </style>
+
+    <style name="ArchosThemeBlue" parent="ArchosTheme">
+        <item name="android:windowBackground">@drawable/obsidian_window_bg</item>
+    </style>
+
+    <style name="ArchosThemeBlack" parent="ArchosTheme">
+        <item name="android:windowBackground">@drawable/obsidian_window_bg</item>
+        <item name="colorPrimary">@color/obsidian_surface</item>
+        <item name="colorPrimaryDark">@color/obsidian_base</item>
+        <item name="colorAccent">@color/obsidian_accent</item>
+        <item name="android:navigationBarColor">@color/obsidian_base</item>
+        <item name="alertDialogTheme">@style/Theme.AlertDialog.Black</item>
+    </style>
+
+    <style name="ArchosThemeBlackNoActionBar" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@drawable/obsidian_window_bg</item>
+        <item name="windowActionModeOverlay">true</item>
+        <item name="actionBarStyle">@style/Widget.Holo.ActionBar.Archos</item>
+        <item name="colorPrimary">@color/obsidian_surface</item>
+        <item name="colorPrimaryDark">@color/obsidian_base</item>
+        <item name="colorAccent">@color/obsidian_accent</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="drawerArrowStyle">@style/DrawerArrowStyle</item>
+        <item name="actionOverflowButtonStyle">@style/OverflowButtonStyle</item>
+        <item name="colorControlNormal">@color/obsidian_text_primary</item>
+        <item name="android:navigationBarColor">@color/obsidian_base</item>
+    </style>
+
+    <style name="ArchosThemeLauncher" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@color/obsidian_base</item>
+    </style>
+
+    <style name="Theme.AlertDialog" parent="Theme.AppCompat.Dialog.Alert">
+        <item name="colorPrimary">@color/obsidian_surface_elevated</item>
+        <item name="colorPrimaryDark">@color/obsidian_base</item>
+        <item name="colorAccent">@color/obsidian_accent</item>
+        <item name="android:background">@color/obsidian_surface</item>
+    </style>
+
+    <style name="Theme.AlertDialog.Black" parent="Theme.AppCompat.Dialog.Alert">
+        <item name="colorPrimary">@color/obsidian_surface_elevated</item>
+        <item name="colorPrimaryDark">@color/obsidian_base</item>
+        <item name="colorAccent">@color/obsidian_accent</item>
+        <item name="android:background">@color/obsidian_surface</item>
+    </style>
+
+    <style name="Theme.TransparentCompat" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="colorPrimary">@color/obsidian_surface</item>
+        <item name="colorAccent">@color/obsidian_accent</item>
+        <item name="android:colorBackgroundCacheHint">@null</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="alertDialogTheme">@style/Theme.AlertDialog</item>
+        <item name="android:navigationBarColor">@color/obsidian_base</item>
+    </style>
+
+    <style name="Theme.DialogMinWidth" parent="Theme.AppCompat.Dialog.MinWidth">
+        <item name="colorPrimary">@color/obsidian_surface</item>
+        <item name="colorAccent">@color/obsidian_accent_light</item>
+        <item name="alertDialogTheme">@style/Theme.AlertDialog</item>
+    </style>
+
+</resources>

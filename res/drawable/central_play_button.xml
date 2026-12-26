@@ -3,8 +3,8 @@
     <!-- Semi-transparent circular background -->
     <item android:top="10dp" android:bottom="10dp" android:left="10dp" android:right="10dp">
         <shape android:shape="oval">
-            <solid android:color="#68000000" />
-            <stroke android:width="0dp" android:color="#40FFFFFF" />
+            <solid android:color="#990B0D12" />
+            <stroke android:width="1.5dp" android:color="#B3F4B740" />
         </shape>
     </item>
     <!-- Play button icon -->

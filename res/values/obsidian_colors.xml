@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Obsidian Cinema palette.
+
+  App-module resources override identically named resources from MediaLib and
+  FileCoreLibrary, so redefining these legacy blue tokens reskins both the
+  Video UI and the shared library UI without modifying upstream modules.
+-->
+<resources>
+
+    <!-- Core Obsidian Cinema tokens -->
+    <color name="obsidian_base">#FF0B0D12</color>
+    <color name="obsidian_surface">#FF151923</color>
+    <color name="obsidian_surface_elevated">#FF1D2230</color>
+    <color name="obsidian_accent">#FFF4B740</color>
+    <color name="obsidian_accent_light">#FFFFD685</color>
+    <color name="obsidian_accent_medium">#FFD99A28</color>
+    <color name="obsidian_accent_dark">#FF8C5F14</color>
+    <color name="obsidian_text_primary">#FFF5F6F8</color>
+    <color name="obsidian_text_secondary">#FFA8B0BF</color>
+    <color name="obsidian_scrim_start">#000B0D12</color>
+    <color name="obsidian_scrim_end">#FF0B0D12</color>
+
+    <!-- Legacy blue ramp -> warm amber ramp -->
+    <color name="lightblue200">#FFFFD685</color>
+    <color name="lightblue400">#FFF4B740</color>
+    <color name="lightblue500">#FFF4B740</color>
+    <color name="lightblue600">#FFE5A82F</color>
+    <color name="lightblue700">#FFD99A28</color>
+    <color name="lightblue800">#FFB87E1D</color>
+    <color name="lightblue900">#FF7A5314</color>
+    <color name="lightblue900_alpha50">#807A5314</color>
+    <color name="lightblueA200">#FFFFCE6B</color>
+    <color name="lightblueA700">#FFE5A82F</color>
+
+    <color name="my_holo_blue_very_dark">#FF4A3716</color>
+    <color name="my_holo_blue_very_dark_dimmed">#204A3716</color>
+    <color name="default_icon_background">#14F4B740</color>
+    <color name="default_icon_background_no_alpha">#FF151923</color>
+    <color name="default_icons_color_filter">#FF8C6A2B</color>
+
+    <!-- Surfaces, scrims and Leanback backgrounds -->
+    <color name="leanback_background_transparent">#CC0B0D12</color>
+    <color name="leanback_background">#FF0B0D12</color>
+    <color name="leanback_background_black">#FF0B0D12</color>
+    <color name="leanback_side">#FF151923</color>
+    <color name="leanback_side_black">#FF151923</color>
+    <color name="leanback_details_background">#FF1D2230</color>
+    <color name="leanback_details_background_black">#FF1D2230</color>
+    <color name="leanback_discreet_text_over_background">#FF8B6424</color>
+    <color name="leanback_no_episode_watched">#FF505763</color>
+    <color name="leanback_n_episodes_watched">#FFF4B740</color>
+    <color name="leanback_all_episodes_watched">#FF7A5314</color>
+    <color name="leanback_very_dark_dim_for_background_manager">#E0000000</color>
+    <color name="error_text_over_blue_background">#FFFF6B6B</color>
+    <color name="white_alpha">#20F5F6F8</color>
+
+    <color name="white_text">#FFF5F6F8</color>
+    <color name="grey_text">#FFA8B0BF</color>
+    <color name="gray_background">#FF1D2230</color>
+    <color name="transparent_white">#33F5F6F8</color>
+    <color name="transparent_white_25">#25F5F6F8</color>
+    <color name="transparent_white_list_divider">#1AF5F6F8</color>
+    <color name="transparent_grey">#AA1D2230</color>
+    <color name="lightgrey">#FF151923</color>
+    <color name="list_item_background_grey">#14000000</color>
+    <color name="grid_item_background">#FF151923</color>
+    <color name="video_info_list_item_background">#10F5F6F8</color>
+
+    <!-- Focus, selection and pressed states -->
+    <color name="video_info_next_prev_button_focused">#33F4B740</color>
+    <color name="video_info_next_prev_button_pressed">#80F4B740</color>
+    <color name="help_overlay_button_normal">#FFD99A28</color>
+    <color name="help_overlay_button_selected">#FFF4B740</color>
+    <color name="help_overlay_button_pressed">#FFFFD685</color>
+    <color name="appwidget_text">#FFF5F6F8</color>
+
+    <!-- Theme-aware tokens: both blue and black variants resolve to Obsidian Cinema -->
+    <color name="theme_primary_blue">#FFF4B740</color>
+    <color name="theme_primary_black">#FF151923</color>
+    <color name="theme_primary_blue_alpha50">#807A5314</color>
+    <color name="theme_primary_black_alpha50">#80151923</color>
+    <color name="theme_accent_blue">#FFF4B740</color>
+    <color name="theme_accent_black">#FFF4B740</color>
+
+    <color name="theme_background_blue">@color/obsidian_base</color>
+    <color name="theme_background_black">@color/obsidian_base</color>
+    <color name="theme_toolbar_blue">@color/obsidian_base</color>
+    <color name="theme_toolbar_black">@color/obsidian_surface</color>
+    <color name="theme_header_blue">#FF241A0C</color>
+    <color name="theme_header_black">@color/obsidian_surface</color>
+    <color name="theme_details_primary_blue">#FF241A0C</color>
+    <color name="theme_details_primary_black">@color/obsidian_surface_elevated</color>
+    <color name="theme_details_secondary_blue">#FF3A2A12</color>
+    <color name="theme_details_secondary_black">#FF252B39</color>
+    <color name="theme_grid_item_blue">@color/obsidian_surface</color>
+    <color name="theme_grid_item_black">@color/obsidian_surface</color>
+    <color name="theme_category_selector_blue">#FF4A3716</color>
+    <color name="theme_category_selector_black">@color/obsidian_surface_elevated</color>
+    <color name="theme_list_pressed_blue">#FF6E521C</color>
+    <color name="theme_list_pressed_black">#FF4A3716</color>
+    <color name="theme_list_focused_blue">#FF4A3716</color>
+    <color name="theme_list_focused_black">#FF4A3716</color>
+    <color name="theme_rescan_blue">#FF2E7D32</color>
+    <color name="theme_rescan_black">#FF1B5E20</color>
+    <color name="theme_private_mode_blue">#FF090B10</color>
+    <color name="theme_private_mode_black">#FF090B10</color>
+    <color name="theme_gradient_start_blue">#FF0B0D12</color>
+    <color name="theme_gradient_start_black">#FF0B0D12</color>
+    <color name="theme_gradient_end_blue">#FF151923</color>
+    <color name="theme_gradient_end_black">#FF151923</color>
+    <color name="theme_search_affordance_blue">#FFFFCE6B</color>
+    <color name="theme_search_affordance_black">#FFFFCE6B</color>
+
+    <!-- Centralized UI accents -->
+    <color name="ui_accent_primary">#FFF4B740</color>
+    <color name="ui_accent_secondary">#FFF4B740</color>
+    <color name="ui_accent_dark">#FF7A5314</color>
+    <color name="ui_accent_medium">#FFD99A28</color>
+    <color name="ui_accent_light">#FFFFD685</color>
+    <color name="ui_accent_alpha50">#807A5314</color>
+    <color name="ui_selector">#FFB87E1D</color>
+    <color name="ui_text_accent">#FFF4B740</color>
+
+</resources>

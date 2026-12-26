@@ -452,8 +452,8 @@
     <string name="quotation_format">&#x201C;%s&#x201D;&#x2003;</string>
 
     <string name="error_permission" tools:ignore="UnusedResources">Not enough permissions</string>
-    <string name="error_permission_storage">Nova Video Player needs storage permission to read local videos, please, grant this permission.</string>
-    <string name="error_permission_all_file_access">Nova Video Player needs all external storage management permission to properly manage local videos/NFO files, please, grant this permission.</string>
+    <string name="error_permission_storage">Obsidian Video Player needs storage permission to read local videos, please, grant this permission.</string>
+    <string name="error_permission_all_file_access">Obsidian Video Player needs all external storage management permission to properly manage local videos/NFO files, please, grant this permission.</string>
     <string name="allow">Allow</string>
     <string name="exit">Exit</string>
     <!-- torrent -->
@@ -978,7 +978,7 @@
     <string name="scheduled_rescan_time">Re-scan time</string>
     <string name="rescan_when_opening_application">Re-scan when opening the application</string>
     <string name="last_rescan_occured">Last re-scan occurred:</string>
-    <string name="error_permission_display_over_apps">Window mode needs special permissions to be displayed in front of other apps. Please, grant Nova Video Player this permission to switch to window mode.</string>
+    <string name="error_permission_display_over_apps">Window mode needs special permissions to be displayed in front of other apps. Please, grant Obsidian Video Player this permission to switch to window mode.</string>
 
 
     <string name="drawer_open">draweropen</string>
@@ -988,7 +988,7 @@
     <string name="rescrap_in_progress">Rescraping whole library</string>
     <string name="rescrap_movies_in_progress">Rescraping all movies</string>
     <string name="rescrap_collections_in_progress">Rescraping all collections</string>
-    <string name="acquire_external_usb_permission">Nova Video needs special permission to access external storage. Please select your storage on next screen</string>
+    <string name="acquire_external_usb_permission">Obsidian Video Player needs special permission to access external storage. Please select your storage on next screen</string>
 
     <string name="rescrap_not_found">Rescrape videos without description</string>
     <string name="rescrap_all_title">Rescrape all</string>
@@ -1028,7 +1028,7 @@
     <string name="sleep_timer_description">Stop video after: </string>
     <string name="picture_in_picture">Picture in picture</string>
     <string name="cast" tools:ignore="UnusedResources">Cast</string>
-    <string name="cast_audio_background">Sound won\'t work while Nova Video Player is in background</string>
+    <string name="cast_audio_background">Sound won\'t work while Obsidian Video Player is in background</string>
     <string name="help_faq">Help / FAQ</string>
     <string name="provider_folders">Cloud</string>
     <string name="rate_us">If you like this app, please support us by rating us 5 stars</string>
@@ -1064,7 +1064,7 @@
         It is strongly advised to restart from a clean install to avoid problems. Please check FAQ for details.</string>
 
     <string name="external_player_service_title">External player playback</string>
-    <string name="external_player_service_description">Nova Video Player provides content for an external player</string>
+    <string name="external_player_service_description">Obsidian Video Player provides content for an external player</string>
     <string name="stop">Stop</string>
 
     <string name="s_visual_impaired">visual impaired</string>
@@ -1078,7 +1078,7 @@
     <string name="s_lyrics">lyrics</string>
     <string name="s_karaoke">karaoke</string>
 
-    <string name="ui_choice_title">It seems that you are using Nova Video Player on a TV.\nIf it is actually the case, we recommend using our new TV user interface</string>
+    <string name="ui_choice_title">It seems that you are using Obsidian Video Player on a TV.\nIf it is actually the case, we recommend using our new TV user interface</string>
     <string name="ui_choice_tv">TV interface</string>
     <string name="ui_choice_tablet">Tablet interface</string>
     <string name="ui_choice_help">You can change your choice in the application settings later</string>

@@ -30,7 +30,7 @@ category, and contents.
                 android:layout_alignParentTop="true"
                 android:layout_height="wrap_content"
                 android:layout_width="match_parent"
-                android:background="@color/leanback_background_transparent"
+                android:background="@drawable/obsidian_toolbar_bg"
                 android:minHeight="?attr/actionBarSize"
                 app:titleTextAppearance="@style/ToolbarTitle"
                 />
@@ -67,7 +67,7 @@ category, and contents.
             android:id="@+id/category_container"
             android:fitsSystemWindows="true"
             android:layout_gravity="start|start"
-            android:background="@color/leanback_background"
+            android:background="@drawable/obsidian_drawer_bg"
             android:layout_height="match_parent"
             android:orientation="vertical" >
 

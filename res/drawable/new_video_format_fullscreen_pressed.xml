@@ -5,7 +5,7 @@
     android:viewportHeight="116">
   <path
       android:pathData="M-0,58a58,58 96.14,1 0,116 0a58,58 96.14,1 0,-116 0z"
-      android:fillColor="#00A7FF"/>
+      android:fillColor="@color/ui_accent_secondary"/>
   <path
       android:pathData="M22.45,22.45L52.94,22.45L42.78,32.61L55.84,45.67L45.68,55.82L32.62,42.76L22.43,52.92L22.45,22.45Z"
       android:fillColor="#ffffff"/>

@@ -196,7 +196,7 @@
     </style>
 
     <style name="CoverDescription.Overlay">
-        <item name="android:background">#BB555555</item>
+        <item name="android:background">#CC0B0D12</item>
         <item name="android:paddingLeft">10dip</item>
     </style>
 
@@ -205,8 +205,8 @@
     <style name="BrowserResumeSlider">
         <item name="android:progressDrawable">@drawable/browser_resume_slider</item>
         <item name="android:orientation">horizontal</item>
-        <item name="android:minHeight">2dip</item>
-        <item name="android:maxHeight">2dip</item>
+        <item name="android:minHeight">3dip</item>
+        <item name="android:maxHeight">3dip</item>
         <item name="android:indeterminateOnly">false</item>
         <item name="android:thumb">@null</item>
     </style>

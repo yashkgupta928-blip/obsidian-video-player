@@ -16,8 +16,8 @@
 
 <resources>
 
-    <dimen name="poster_width">130dip</dimen>
-    <dimen name="poster_height">195dip</dimen>
+    <dimen name="poster_width">140dip</dimen>
+    <dimen name="poster_height">210dip</dimen>
 
     <dimen name="poster_width_large">208dip</dimen>
     <dimen name="poster_height_large">130dip</dimen>

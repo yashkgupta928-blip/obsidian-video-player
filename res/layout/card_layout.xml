@@ -11,7 +11,7 @@
         android:layout_height="220dp"
         android:layout_gravity="center"
         android:animateLayoutChanges="true"
-        android:background="#FF494949"
+        android:background="@drawable/obsidian_tv_card_bg"
         android:focusable="true" >
 
         <LinearLayout
